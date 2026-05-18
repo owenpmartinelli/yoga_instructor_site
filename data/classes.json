@@ -1,0 +1,47 @@
+[
+  {
+    "name": "Beginner Flow",
+    "description": "A slow, approachable class focused on breath, mobility, and foundational poses.",
+    "duration": "60 minutes",
+    "level": "Beginner",
+    "price": "$25",
+    "best_for": "New students, returning students, and anyone who wants a supportive pace.",
+    "booking_url": "/book"
+  },
+  {
+    "name": "Restorative Yoga",
+    "description": "A gentle practice centered on relaxation, flexibility, and nervous system reset.",
+    "duration": "60 minutes",
+    "level": "All levels",
+    "price": "$25",
+    "best_for": "Stress relief, recovery days, and students who want a slower practice.",
+    "booking_url": "/book"
+  },
+  {
+    "name": "Private Session",
+    "description": "One-on-one yoga instruction customized around your body, goals, mobility, and comfort level.",
+    "duration": "75 minutes",
+    "level": "Personalized",
+    "price": "$90",
+    "best_for": "Students who want individual guidance, modifications, or focused progress.",
+    "booking_url": "/book"
+  },
+  {
+    "name": "Small Group Yoga",
+    "description": "A relaxed class for friends, families, or small groups who want a private shared practice.",
+    "duration": "60 minutes",
+    "level": "All levels",
+    "price": "From $120",
+    "best_for": "Groups of 3–8 people looking for a private class experience.",
+    "booking_url": "/book"
+  },
+  {
+    "name": "Corporate Yoga",
+    "description": "Workplace-friendly yoga designed to reduce stress, improve posture, and reset focus.",
+    "duration": "45–60 minutes",
+    "level": "All levels",
+    "price": "Contact for pricing",
+    "best_for": "Offices, teams, retreats, and wellness events.",
+    "booking_url": "/contact"
+  }
+]

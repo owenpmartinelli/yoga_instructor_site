@@ -1,0 +1,17 @@
+{
+  "business_name": "Maya Chen Yoga",
+  "tagline": "Private and small-group yoga for calm strength, mobility, and balance.",
+  "instructor_name": "Maya Chen",
+  "city": "San Francisco",
+  "state": "CA",
+  "service_area": "San Francisco Bay Area",
+  "email": "hello@example.com",
+  "phone": "(415) 555-0123",
+  "instagram_url": "https://www.instagram.com/",
+  "facebook_url": "https://www.facebook.com/",
+  "booking_form_embed_url": "https://example.com/replace-with-your-embedded-form-url",
+  "booking_button_text": "Request a Booking",
+  "primary_cta_url": "/book",
+  "secondary_cta_url": "/classes",
+  "meta_description": "Beginner-friendly private and small-group yoga instruction focused on breath, mobility, strength, and relaxation."
+}

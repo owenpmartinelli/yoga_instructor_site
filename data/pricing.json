@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Drop-In Class",
+    "price": "$25",
+    "description": "Single group class for new or returning students.",
+    "button_text": "Request a Spot",
+    "button_url": "/book"
+  },
+  {
+    "name": "5-Class Pack",
+    "price": "$110",
+    "description": "A discounted pack for students who want a regular practice.",
+    "button_text": "Request Package",
+    "button_url": "/book"
+  },
+  {
+    "name": "Private Session",
+    "price": "$90",
+    "description": "One-on-one instruction tailored to your needs and goals.",
+    "button_text": "Request Private Session",
+    "button_url": "/book"
+  },
+  {
+    "name": "Private 5-Pack",
+    "price": "$400",
+    "description": "A discounted private package for deeper personalized work.",
+    "button_text": "Request Package",
+    "button_url": "/book"
+  },
+  {
+    "name": "Corporate Yoga",
+    "price": "Custom",
+    "description": "Wellness sessions for offices, retreats, and team events.",
+    "button_text": "Ask About Corporate Yoga",
+    "button_url": "/contact"
+  }
+]
